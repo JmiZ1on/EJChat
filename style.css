@@ -1,0 +1,95 @@
+/* === GLOBAL === */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  background: radial-gradient(circle at top, #2b0f14, #0d0507);
+  font-family: Arial, sans-serif;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* === CHAT CONTAINER === */
+.chat {
+  width: 420px;
+  height: 600px;
+  background: #14080b;
+  border-radius: 14px;
+  box-shadow:
+    0 0 20px #ff3c00,
+    0 0 60px rgba(255, 60, 0, 0.3);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* === HEADER === */
+.header {
+  padding: 14px;
+  text-align: center;
+  font-weight: bold;
+  letter-spacing: 1px;
+  background: linear-gradient(90deg, #3a0f14, #1a0709);
+  color: #ffb347;
+  text-shadow: 0 0 8px #ff6a00;
+}
+
+/* === MESSAGES === */
+#messages {
+  flex: 1;
+  padding: 12px;
+  overflow-y: auto;
+  background: #0d0507;
+}
+
+.msg {
+  margin-bottom: 8px;
+  line-height: 1.4;
+}
+
+.msg span {
+  color: #ff6a00;
+  font-weight: bold;
+}
+
+/* === INPUT AREA === */
+.input {
+  display: flex;
+  gap: 6px;
+  padding: 10px;
+  background: #14080b;
+  border-top: 1px solid #ff3c00;
+}
+
+.input input {
+  flex: 1;
+  background: #0d0507;
+  border: 1px solid #ff3c00;
+  border-radius: 6px;
+  padding: 6px 8px;
+  color: white;
+  outline: none;
+}
+
+.input input::placeholder {
+  color: #aa6a5a;
+}
+
+.input button {
+  background: linear-gradient(180deg, #ff6a00, #ff3c00);
+  border: none;
+  border-radius: 6px;
+  color: white;
+  padding: 0 14px;
+  cursor: pointer;
+  box-shadow: 0 0 10px #ff3c00;
+}
+
+.input button:hover {
+  filter: brightness(1.1);
+}
